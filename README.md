@@ -1,6 +1,6 @@
 # Can LEBA
 
-**Founder & AI Systems Architect · ORDIS · SoundByGaia**
+**Founder & AI Architect at SoundByGAIA | Independent AI Researcher**
 
 I build AI systems with explicit authority boundaries, durable execution and evidence that can be inspected. My work combines local language models, systems engineering and practical software delivery.
 
